@@ -1,0 +1,16 @@
+import random
+
+a = random.randint(1, 10)
+
+while True:
+    x = int(input("Guess a number (1-10): "))
+
+    if x > a:
+        print("Too High")
+
+    elif x < a:
+        print("Too Low")
+
+    else:
+        print("Correct! You Won!")
+        break
